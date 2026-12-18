@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RESURGEは、経営者のための完全個室パーソナルジムを想定した自主制作LPです。">
+  <meta name="theme-color" content="#0c0c0c">
+  <title>RESURGE｜経営者のための完全個室パーソナルジム</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="js/navigation.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">メインコンテンツへ移動</a>
+
+  <!-- HEADER：HeroとFooterの間だけ表示する固定ナビゲーション -->
+  <header class="site-header" id="site-header" inert>
+    <div class="site-header__inner">
+      <a class="site-header__brand brand" href="#hero" aria-label="RESURGE トップへ">RESURGE</a>
+
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <ul class="site-nav__list">
+          <li><a href="#concept">コンセプト</a></li>
+          <li><a href="#feature">選ばれる理由</a></li>
+          <li><a href="#facility">施設紹介</a></li>
+          <li><a href="#price">料金</a></li>
+          <li><a href="#trainer">トレーナー</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <button class="button button--gold site-header__cta" type="button" popovertarget="reservation-demo">
+        無料体験を予約する <span aria-hidden="true">→</span>
+      </button>
+
+      <!-- タブレット・スマートフォンのメニュー開閉 -->
+      <button class="site-header__menu" type="button" aria-label="メニューを開く" aria-controls="site-nav" aria-expanded="false" hidden>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =========================================================
+      HERO：PCは横長画像、スマホは元の縦長画像
+    ========================================================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <picture class="hero__picture">
+        <source media="(max-width: 767px)" srcset="images/gym-hero.webp">
+        <img class="hero__image" src="images/hero_desktop.webp" alt="ケーブルトレーニングに集中する女性" fetchpriority="high" width="1672" height="941">
+      </picture>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">RESURGE</h1>
+          <p class="hero__catch">誰にも見られない。<br>だから、本気になれる。</p>
+          <p class="hero__subtitle">経営者のための完全個室パーソナルジム</p>
+
+          <div class="offer hero__offer" aria-label="期間限定キャンペーン">
+            <p class="offer__deadline"><time datetime="2026-12-30">12.30</time>までの期間限定</p>
+            <dl class="offer__list">
+              <div class="offer__item">
+                <dt class="offer__label">入会金</dt>
+                <dd class="offer__price">
+                  <span class="offer__regular"><s>33,000円</s></span>
+                  <span class="offer__arrow" aria-hidden="true">→</span>
+                  <strong class="offer__free">0<span class="offer__unit">円</span></strong>
+                </dd>
+              </div>
+              <div class="offer__item">
+                <dt class="offer__label">体験＋カウンセリング</dt>
+                <dd class="offer__price">
+                  <span class="offer__regular"><s>11,000円</s></span>
+                  <span class="offer__arrow" aria-hidden="true">→</span>
+                  <strong class="offer__free">0<span class="offer__unit">円</span></strong>
+                </dd>
+              </div>
+            </dl>
+            <p class="offer__note">入会金無料は2026年12月30日までのご入会が対象です。</p>
+          </div>
+
+          <button class="button button--gold hero__cta" type="button" popovertarget="reservation-demo">
+            無料体験を予約する <span aria-hidden="true">→</span>
+          </button>
+          <p class="hero__cta-note">入会前の体験も可能・無理な勧誘なし</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+      CONCEPT
+    ========================================================== -->
+    <section class="concept section section--light" id="concept" aria-labelledby="concept-title">
+      <div class="concept__inner">
+        <div class="concept__content">
+          <p class="section-label">CONCEPT</p>
+          <h2 class="concept__title" id="concept-title">仕事に妥協しないあなたへ。<br>自分自身にも、最高の投資を。</h2>
+          <div class="concept__description">
+            <p>仕事では、常に結果を求められる。<br>だからこそ、自分の身体を後回しにしてほしくない。</p>
+            <p>人目を気にせず、待ち時間もなく、<br>専属トレーナーと自分だけの時間に集中する。</p>
+            <p>鍛えられた身体。<br>自信に満ちた立ち姿。<br>日々をエネルギッシュに過ごせる自分へ。</p>
+            <p>RESURGEは、ただ身体を鍛える場所ではない。</p>
+          </div>
+          <p class="concept__statement">仕事も人生も、より高い水準を目指すあなたのためのプライベートジム。</p>
+        </div>
+        <div class="concept__visual">
+          <img src="images/concept_deadlift.webp" alt="大きな窓のあるジムでバーベルを持ち上げる男性" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+      FEATURE
+    ========================================================== -->
+    <section class="feature section" id="feature" aria-labelledby="feature-title">
+      <header class="section-heading section-heading--dark feature__heading">
+        <p class="section-heading__english">THE RESURGE <span>DIFFERENCE</span></p>
+        <h2 class="section-heading__title" id="feature-title">選ばれる3つの理由</h2>
+      </header>
+
+      <article class="feature__item feature__item--light">
+        <div class="feature__visual">
+          <img src="images/feature_private.webp" alt="大きな窓と洗練された設備のある完全個室のジム" loading="lazy">
+        </div>
+        <div class="feature__content">
+          <p class="feature__label"><span class="feature__number">01</span> / PRIVATE</p>
+          <h3 class="feature__title">誰にも邪魔されない。<br>自分だけの空間。</h3>
+          <p class="feature__description">完全個室だからこそ実現する、周囲を気にせずトレーニングに没頭できる環境。外からの視線を遮りながら、開放感のある空間で、自分自身に向き合う時間をお過ごしいただけます。</p>
+        </div>
+      </article>
+
+      <article class="feature__item feature__item--dark feature__item--reverse">
+        <div class="feature__visual">
+          <img src="images/feature_personal.webp" alt="女性トレーナーがマンツーマンでトレーニングを指導する様子" loading="lazy">
+        </div>
+        <div class="feature__content">
+          <p class="feature__label"><span class="feature__number">02</span> / PERSONAL</p>
+          <h3 class="feature__title">あなた以外のために<br>作られたメニューはない。</h3>
+          <p class="feature__description">専属トレーナーが身体の状態・目標・ライフスタイルを丁寧に把握し、あなただけのトレーニングプログラムを設計します。身体の変化に合わせ、無理なく取り組めるようサポートします。</p>
+        </div>
+      </article>
+
+      <article class="feature__item feature__item--light">
+        <div class="feature__visual">
+          <img src="images/feature_performance.webp" alt="ローイングマシンでトレーニングに集中する男性" loading="lazy">
+        </div>
+        <div class="feature__content">
+          <p class="feature__label"><span class="feature__number">03</span> / PERFORMANCE</p>
+          <h3 class="feature__title">貴重な時間を、<br>無駄にしない。</h3>
+          <p class="feature__description">完全予約制で待ち時間をなくし、限られた時間の中でも効率的にトレーニングできる環境をご用意。質の高いサポートで、忙しい経営者の身体づくりを支えます。</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- =========================================================
+      FACILITY
+    ========================================================== -->
+    <section class="facility section section--dark" id="facility" aria-labelledby="facility-title">
+      <div class="section-inner facility__inner">
+        <header class="section-heading">
+          <p class="section-heading__english">FACILITY</p>
+          <h2 class="section-heading__title" id="facility-title">プライベートであること。<br>それは、贅沢であること。</h2>
+        </header>
+
+        <figure class="facility__main">
+          <img src="images/facility_training-studio.webp" alt="床から天井までの大きな窓がある、開放的なプライベートトレーニングスタジオ" loading="lazy">
+          <figcaption class="facility__caption">
+            <h3 class="facility__name">TRAINING STUDIO</h3>
+            <p>外からの視線を遮る、開放感のある完全個室</p>
+          </figcaption>
+        </figure>
+
+        <div class="facility__gallery">
+          <figure class="facility__item">
+            <img src="images/facility_lounge.webp" alt="上質なソファと大理石のテーブルを備えたプライベートラウンジ" loading="lazy">
+            <figcaption class="facility__caption">
+              <h3 class="facility__name">PRIVATE LOUNGE</h3>
+              <p>ホテルライクなプライベートラウンジ</p>
+            </figcaption>
+          </figure>
+          <figure class="facility__item">
+            <img src="images/facility_powder-room.webp" alt="照明付きの大きな鏡と身支度用のスペースがあるパウダールーム" loading="lazy">
+            <figcaption class="facility__caption">
+              <h3 class="facility__name">POWDER ROOM</h3>
+              <p>上質なパウダールーム</p>
+            </figcaption>
+          </figure>
+          <figure class="facility__item">
+            <img src="images/facility_shower-room.webp" alt="明るい大理石とゴールドの金具を使用した清潔なシャワールーム" loading="lazy">
+            <figcaption class="facility__caption">
+              <h3 class="facility__name">SHOWER ROOM</h3>
+              <p>清潔感のあるシャワールーム</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+      PROGRAM & PRICE
+    ========================================================== -->
+    <section class="price section section--light" id="price" aria-labelledby="price-title">
+      <div class="section-inner price__inner">
+        <header class="section-heading">
+          <p class="section-heading__english">PROGRAM &amp; PRICE</p>
+          <h2 class="section-heading__title" id="price-title">あなたの目標に、ふさわしい選択を。</h2>
+        </header>
+
+        <div class="price__plans">
+          <article class="plan">
+            <h3 class="plan__name">EXECUTIVE</h3>
+            <p class="plan__amount"><strong>132,000</strong><span>円／月</span></p>
+            <ul class="plan__specs">
+              <li>月8回</li>
+              <li>90分／回</li>
+            </ul>
+            <p class="plan__purpose">継続的な身体づくり</p>
+            <p class="plan__description">仕事と両立しながら、継続的なトレーニング習慣を身につけたい方へ。</p>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">ELITE</h3>
+            <p class="plan__amount"><strong>220,000</strong><span>円／月</span></p>
+            <ul class="plan__specs">
+              <li>月16回</li>
+              <li>105分／回</li>
+            </ul>
+            <p class="plan__purpose">集中的なトレーニング</p>
+            <p class="plan__description">トレーニングの頻度を高め、理想の身体づくりに集中的に取り組みたい方へ。</p>
+          </article>
+
+          <article class="plan plan--signature">
+            <h3 class="plan__name">SIGNATURE</h3>
+            <p class="plan__amount"><strong>495,000</strong><span>円／3ヶ月</span></p>
+            <ul class="plan__specs">
+              <li>全36回</li>
+              <li>120分／回</li>
+            </ul>
+            <p class="plan__purpose">総合サポート</p>
+            <p class="plan__description">トレーニング・食事・生活習慣まで、包括的に見直したい方へ。</p>
+          </article>
+        </div>
+
+        <div class="price__comparison">
+          <h3 class="price__comparison-title" id="comparison-title">プラン詳細比較</h3>
+          <div class="price__table-scroll" role="region" aria-labelledby="comparison-title" tabindex="0">
+            <table class="comparison-table">
+              <caption class="visually-hidden">各料金プランのサービス内容比較</caption>
+              <thead>
+                <tr>
+                  <th scope="col">内容</th>
+                  <th scope="col">EXECUTIVE</th>
+                  <th scope="col">ELITE</th>
+                  <th scope="col">SIGNATURE</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">トレーニング回数</th><td>月8回</td><td>月16回</td><td>全36回／3ヶ月</td></tr>
+                <tr><th scope="row">セッション時間</th><td>90分</td><td>105分</td><td>120分</td></tr>
+                <tr><th scope="row">トレーニングの目安</th><td>75分</td><td>90分</td><td>90分</td></tr>
+                <tr><th scope="row">ストレッチ・身体のケアの目安</th><td>15分</td><td>15分</td><td>30分</td></tr>
+                <tr><th scope="row">完全個室</th><td>あり</td><td>あり</td><td>あり</td></tr>
+                <tr><th scope="row">専属トレーナー</th><td>あり</td><td>あり</td><td>あり</td></tr>
+                <tr><th scope="row">オーダーメイドメニュー</th><td>あり</td><td>あり</td><td>あり</td></tr>
+                <tr><th scope="row">食事サポート</th><td>基本</td><td>個別指導</td><td>毎日</td></tr>
+                <tr><th scope="row">コンディション管理</th><td>月1回</td><td>月2回</td><td>毎週</td></tr>
+                <tr><th scope="row">生活習慣サポート</th><td>なし</td><td>なし</td><td>あり</td></tr>
+                <tr><th scope="row">優先予約</th><td>なし</td><td>なし</td><td>あり</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="price__notes">
+            <p>※セッション内のトレーニングと身体のケアの配分は、身体の状態やご希望に合わせて調整します。</p>
+            <p>※シャワー・パウダールーム・ラウンジの施設利用時間はセッションとは別枠です。</p>
+          </div>
+        </div>
+
+        <div class="price__cta">
+          <button class="button button--gold" type="button" popovertarget="reservation-demo">
+            無料体験を予約する <span aria-hidden="true">→</span>
+          </button>
+          <p>プラン選びも無料カウンセリングでご相談ください。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+      TRAINER：プロフィール詳細は架空の設定確定後に追加
+    ========================================================== -->
+    <section class="trainer section section--dark" id="trainer" aria-labelledby="trainer-title">
+      <div class="section-inner trainer__inner">
+        <header class="section-heading">
+          <p class="section-heading__english">TRAINER</p>
+          <h2 class="section-heading__title" id="trainer-title">あなたの本気に、プロフェッショナルで応える。</h2>
+        </header>
+
+        <div class="trainer__profiles">
+          <article class="trainer-profile">
+            <img class="trainer-profile__image" src="images/trainer_male.webp" alt="黒いRESURGEのユニフォームを着た男性トレーナー" loading="lazy">
+            <div class="trainer-profile__content">
+              <h3 class="trainer-profile__role">HEAD TRAINER</h3>
+              <p class="trainer-profile__name">男性トレーナー</p>
+              <!-- TODO：架空の氏名・保有資格・指導歴を確定して記載 -->
+              <dl class="trainer-profile__details">
+                <div><dt>保有資格</dt><dd>設定予定</dd></div>
+                <div><dt>指導歴</dt><dd>設定予定</dd></div>
+                <div><dt>得意分野</dt><dd>ボディメイク・パフォーマンス向上・コンディショニング</dd></div>
+              </dl>
+              <p class="trainer-profile__message">それぞれの目標に寄り添い、限られた時間を大切にしたトレーニングをサポートします。</p>
+            </div>
+          </article>
+
+          <article class="trainer-profile">
+            <img class="trainer-profile__image" src="images/trainer_female.webp" alt="黒いRESURGEのユニフォームを着て微笑む女性トレーナー" loading="lazy">
+            <div class="trainer-profile__content">
+              <h3 class="trainer-profile__role">PERSONAL TRAINER</h3>
+              <p class="trainer-profile__name">女性トレーナー</p>
+              <!-- TODO：架空の氏名・保有資格・指導歴を確定して記載 -->
+              <dl class="trainer-profile__details">
+                <div><dt>保有資格</dt><dd>設定予定</dd></div>
+                <div><dt>指導歴</dt><dd>設定予定</dd></div>
+                <div><dt>得意分野</dt><dd>ボディメイク・コンディショニング・女性の身体づくり</dd></div>
+              </dl>
+              <p class="trainer-profile__message">身体に関するお悩みも安心してお話しいただけるよう、一人ひとりに合わせて丁寧にサポートします。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="trainer__assurance">
+          <h3>女性トレーナーのご指名も可能です。</h3>
+          <p>身体に関するデリケートなお悩みも、安心してご相談ください。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+      FLOW
+    ========================================================== -->
+    <section class="flow section section--light" id="flow" aria-labelledby="flow-title">
+      <div class="section-inner flow__inner">
+        <header class="section-heading">
+          <p class="section-heading__english">FLOW</p>
+          <h2 class="section-heading__title" id="flow-title">無料体験の流れ</h2>
+        </header>
+
+        <ol class="flow__steps">
+          <li class="flow-step">
+            <span class="flow-step__number" aria-hidden="true">01</span>
+            <img class="flow-step__image" src="images/flow_01_reservation.webp" alt="スマートフォンで予約する男性" loading="lazy">
+            <h3 class="flow-step__title">無料体験のご予約</h3>
+            <p>ご希望の日時・トレーナーを選択。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-step__number" aria-hidden="true">02</span>
+            <img class="flow-step__image" src="images/flow_02_counseling.webp" alt="ラウンジで女性トレーナーに悩みや目標を相談する男性" loading="lazy">
+            <h3 class="flow-step__title">カウンセリング</h3>
+            <p>身体のお悩みや目標、ライフスタイルをヒアリング。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-step__number" aria-hidden="true">03</span>
+            <img class="flow-step__image" src="images/flow_03_training.webp" alt="女性トレーナーの指導を受けながらトレーニングを体験する男性" loading="lazy">
+            <h3 class="flow-step__title">トレーニング体験</h3>
+            <p>一人ひとりに合わせたトレーニングを体験。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-step__number" aria-hidden="true">04</span>
+            <img class="flow-step__image" src="images/flow_04_program.webp" alt="トレーニング後、トレーナーからタブレットでプランの説明を受ける男性" loading="lazy">
+            <h3 class="flow-step__title">プログラムのご提案</h3>
+            <p>目標やご都合に合わせたプランをご案内。</p>
+          </li>
+        </ol>
+
+        <aside class="flow__assurance">
+          <h3>無理な勧誘や、その場での入会の強要は一切ございません。</h3>
+          <p>まずはRESURGEの空間とサービスをご体感ください。</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+      ACCESS
+    ========================================================== -->
+    <section class="access section section--champagne" id="access" aria-labelledby="access-title">
+      <div class="section-inner access__inner">
+        <header class="section-heading">
+          <p class="section-heading__english">ACCESS</p>
+          <h2 class="section-heading__title" id="access-title">ビジネスの中心に、自分だけの時間を。</h2>
+        </header>
+
+        <div class="access__layout">
+          <div class="access__info">
+            <p class="access__brand">RESURGE<span>PRIVATE EXECUTIVE GYM</span></p>
+            <dl class="access__details">
+              <div><dt>所在地</dt><dd>東京都千代田区丸の内</dd></div>
+              <div><dt>アクセス</dt><dd>JR東京駅より徒歩5分</dd></div>
+              <div><dt>営業時間</dt><dd><time datetime="07:00">7:00</time>〜<time datetime="23:00">23:00</time></dd></div>
+              <div><dt>ご利用方法</dt><dd>完全予約制</dd></div>
+              <div><dt>駐車場</dt><dd>提携駐車場あり</dd></div>
+            </dl>
+            <img class="access__street" src="images/access_marunouchi.webp" alt="丸の内のビジネス街をイメージした街並み" loading="lazy">
+            <p class="access__note">※架空の施設設定です。掲載画像はイメージです。</p>
+          </div>
+
+          <!-- イメージマップ：正確な実在の住所・道順を示す地図ではない -->
+          <figure class="access-map">
+            <div class="access-map__canvas" role="img" aria-label="丸の内と東京駅周辺をイメージした架空の地図">
+              <div class="access-map__roads" aria-hidden="true"></div>
+              <span class="access-map__district" aria-hidden="true">丸の内</span>
+              <span class="access-map__station" aria-hidden="true">東京駅</span>
+              <span class="access-map__pin" aria-hidden="true"></span>
+              <span class="access-map__label" aria-hidden="true">RESURGE</span>
+            </div>
+            <figcaption class="access-map__caption">イメージマップ（実際の所在地・道順を示すものではありません）</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+      FAQ：details/summary によるネイティブなアコーディオン
+    ========================================================== -->
+    <section class="faq section section--dark" id="faq" aria-labelledby="faq-title">
+      <div class="section-inner faq__inner">
+        <header class="section-heading faq__heading">
+          <p class="section-heading__english">FAQ</p>
+          <h2 class="section-heading__title" id="faq-title">よくあるご質問</h2>
+        </header>
+
+        <div class="faq__list">
+          <details class="faq-item">
+            <summary><span class="faq-item__question-mark" aria-hidden="true">Q.</span><span>トレーニング初心者でも利用できますか？</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer"><p>もちろんです。運動経験を問わず、お一人おひとりの体力や目標に合わせたメニューをご提案します。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__question-mark" aria-hidden="true">Q.</span><span>女性トレーナーを指名できますか？</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer"><p>はい。女性トレーナーのご指名も可能です。ご予約時にご希望をお伝えください。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__question-mark" aria-hidden="true">Q.</span><span>無料体験には何を持参すればよいですか？</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer"><p>当日の持ち物は、ご予約時にご案内いたします。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__question-mark" aria-hidden="true">Q.</span><span>無料体験だけでも利用できますか？</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer"><p>はい。入会を決める前でも無料体験をご利用いただけます。無理な勧誘や、その場での入会の強要はございません。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__question-mark" aria-hidden="true">Q.</span><span>入会後にプランを変更できますか？</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer"><p>プラン変更については、カウンセリング時にご相談ください。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__question-mark" aria-hidden="true">Q.</span><span>予約の変更・キャンセルはできますか？</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer"><p>予約の変更・キャンセルに関する詳細は、ご予約時にご案内いたします。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__question-mark" aria-hidden="true">Q.</span><span>シャワーやラウンジの利用に追加料金はかかりますか？</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer"><p>施設利用時間はセッションとは別枠です。料金に関する詳細はカウンセリング時にご案内いたします。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__question-mark" aria-hidden="true">Q.</span><span>支払い方法は何がありますか？</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer"><p>お支払い方法は、無料カウンセリング時にご案内いたします。</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+      CAMPAIGN & CTA
+    ========================================================== -->
+    <section class="campaign section section--dark" id="campaign" aria-labelledby="campaign-title">
+      <img class="campaign__background" src="images/campaign_bg.webp" alt="ダンベルを使ったトレーニングに集中する男性" loading="lazy">
+      <div class="campaign__inner">
+        <div class="campaign__content">
+          <p class="campaign__brand">RESURGE<span>PRIVATE EXECUTIVE GYM</span></p>
+          <h2 class="campaign__title" id="campaign-title">新しい自分へ、<br>踏み出すなら今。</h2>
+
+          <div class="offer campaign__offer" aria-label="期間限定キャンペーン">
+            <p class="offer__deadline"><time datetime="2026-12-30">12.30</time>までの期間限定キャンペーン</p>
+            <dl class="offer__list">
+              <div class="offer__item">
+                <dt class="offer__label">入会金</dt>
+                <dd class="offer__price">
+                  <span class="offer__regular"><s>33,000円</s></span>
+                  <span class="offer__arrow" aria-hidden="true">→</span>
+                  <strong class="offer__free">0<span class="offer__unit">円</span></strong>
+                </dd>
+              </div>
+              <div class="offer__item">
+                <dt class="offer__label">体験＋カウンセリング</dt>
+                <dd class="offer__price">
+                  <span class="offer__regular"><s>11,000円</s></span>
+                  <span class="offer__arrow" aria-hidden="true">→</span>
+                  <strong class="offer__free">0<span class="offer__unit">円</span></strong>
+                </dd>
+              </div>
+            </dl>
+            <p class="offer__total">最大<strong>44,000円</strong>分の特典</p>
+          </div>
+
+          <button class="button button--gold campaign__cta" type="button" popovertarget="reservation-demo">
+            無料体験を予約する <span aria-hidden="true">→</span>
+          </button>
+          <p class="campaign__assurance">無理な勧誘なし・体験のみでもOK</p>
+          <p class="campaign__note">入会金無料は2026年12月30日までのご入会が対象です。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+    FOOTER
+  ========================================================== -->
+  <footer class="footer" id="footer">
+    <div class="section-inner footer__inner">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="#hero" class="brand" aria-label="RESURGE トップへ">RESURGE</a>
+          <p>PRIVATE EXECUTIVE GYM</p>
+        </div>
+        <div class="footer__information">
+          <h2>INFORMATION</h2>
+          <p>東京都千代田区丸の内</p>
+          <p>JR東京駅より徒歩5分</p>
+          <p>7:00〜23:00／完全予約制</p>
+        </div>
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
+          <h2>NAVIGATION</h2>
+          <ul>
+            <li><a href="#concept">コンセプト</a></li>
+            <li><a href="#feature">選ばれる理由</a></li>
+            <li><a href="#facility">施設紹介</a></li>
+            <li><a href="#price">料金</a></li>
+            <li><a href="#trainer">トレーナー</a></li>
+            <li><a href="#flow">無料体験の流れ</a></li>
+            <li><a href="#access">アクセス</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <!-- TODO：ポリシー・利用規約ページの制作後にリンクを有効化 -->
+        <ul class="footer__legal">
+          <li>プライバシーポリシー（準備中）</li>
+          <li>利用規約（準備中）</li>
+        </ul>
+        <p class="footer__disclosure">このサイトはAtelier-Merによる架空のジムを想定した自主制作作品です。実際の施設・予約・キャンペーンは存在しません。</p>
+        <small class="footer__copyright">&copy; 2026 RESURGE. All Rights Reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- スマホ向け固定CTA：HeroとFooterの間で右下に表示 -->
+  <div class="mobile-cta" hidden inert>
+    <button class="button button--gold" type="button" popovertarget="reservation-demo">
+      無料体験を予約する <span aria-hidden="true">→</span>
+    </button>
+  </div>
+
+  <!-- 自主制作LPなので、予約は受け付けずデモの案内を出す。
+       実案件時は予約システムやフォームへの接続に置き換える。 -->
+  <div class="reservation-demo" id="reservation-demo" popover="auto" role="dialog" aria-labelledby="reservation-demo-title">
+    <h2 id="reservation-demo-title">無料体験予約</h2>
+    <p>こちらはポートフォリオ用のデモサイトです。実際のご予約は受け付けておりません。</p>
+    <button class="button" type="button" popovertarget="reservation-demo" popovertargetaction="hide">閉じる</button>
+  </div>
+</body>
+</html>
