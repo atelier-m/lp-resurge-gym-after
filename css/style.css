@@ -529,6 +529,7 @@ ol {
   font-family: var(--font-en);
   font-size: 1.4em;
   font-weight: 900;
+  font-style: italic;
   line-height: 1;
 }
 
@@ -565,6 +566,7 @@ ol {
 .offer__regular {
   font-size: clamp(1.05rem, 1.9vw, 1.65rem);
   font-weight: 700;
+  font-style: italic;
   font-variant-numeric: tabular-nums;
 }
 
@@ -581,20 +583,28 @@ ol {
 }
 
 .offer__free {
-  color: var(--gold-light);
   font-family: var(--font-display);
   font-weight: 900;
+  font-style: italic;
   font-size: clamp(4.7rem, 7.2vw, 7.3rem);
   line-height: 0.92;
   letter-spacing: -0.015em;
   white-space: nowrap;
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .offer__unit {
+  display: inline-block;
   font-family: var(--font-jp);
   font-size: 0.34em;
   font-weight: 800;
-  margin-left: 0.12em;
+  font-style: normal;
+  color: var(--gold-light);
+  line-height: 1.15;
+  margin-left: 0.28em;
 }
 
 .offer__note,
@@ -657,26 +667,11 @@ ol {
 /* 通常価格 */
 .hero .offer__regular {
   font-size: clamp(0.72rem, 4.2cqi, 1.65rem);
-  font-style: italic;
 }
 
 /* 0円 */
 .hero .offer__free {
   font-size: clamp(2.6rem, 15cqi, 7.3rem);
-  font-style: italic;
-  background: var(--gold-gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-/* 円の見切れ防止 */
-.hero .offer__unit {
-  display: inline-block;
-  color: var(--gold-light);
-  font-style: normal;
-  line-height: 1.15;
-  margin-left: 0.28em;
 }
 
 /* 料金項目名 */
