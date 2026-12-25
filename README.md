@@ -3,7 +3,7 @@
 PRIVATE EXECUTIVE GYM
 Design & Development by Atelier-Mer
 
-![RESURGE](images/preview.webp)
+![RESURGE](docs/preview.webp)
 
 ## プロジェクト概要
 
