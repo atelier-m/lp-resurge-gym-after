@@ -19,7 +19,6 @@ Design & Development by Atelier-Mer
 ## 公開サイト
 
 - [After｜リニューアル後](https://atelier-m.github.io/lp-resurge-gym-after/)
-- [Before｜リニューアル前](https://atelier-m.github.io/lp-resurge-gym/)
 
 ## デザイン・設計
 
